@@ -21,7 +21,8 @@
     --ink:#4a2c2a;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  *{-webkit-tap-highlight-color:transparent}
   body{
     font-family:'Quicksand',sans-serif;
     color:var(--ink);
@@ -224,6 +225,7 @@
   @media (max-width:520px){
     .paper{padding:48px 22px 40px 40px}
     .paper::before{left:26px}
+    .paper .corner{right:-4px;font-size:38px}
   }
   @media (prefers-reduced-motion:reduce){
     *{animation:none!important;transition:none!important}
@@ -345,7 +347,7 @@
     <p class="hint reveal">tap each one 🌸</p>
     <div class="cards reveal">
       <div class="card"><div class="card-inner">
-        <div class="face front"><div class="emoji">🫶</div><div class="label">when it gets heavy</div></div>
+        <div class="face front"><div class="emoji">💞</div><div class="label">when it gets heavy</div></div>
         <div class="face back">Nandito lang ako, always. You never have to carry it alone, luv.</div>
       </div></div>
       <div class="card"><div class="card-inner">
